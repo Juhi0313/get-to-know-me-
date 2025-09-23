@@ -10,7 +10,7 @@ const Portfolio = () => {
       setIsScrolled(window.scrollY > 50);
     
   
-      // Update active section based on scroll position
+      
       const sections = ['home', 'about', 'projects', 'achievements', 'hobbies', 'contact'];
       const current = sections.find(section => {
         const element = document.getElementById(section);
@@ -34,7 +34,7 @@ const Portfolio = () => {
 
   return (
     <div className="bg-black text-white font-mono overflow-x-hidden">
-      {/* Navigation */}
+      
       <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${
         isScrolled ? 'bg-black/90 backdrop-blur-md border-b border-pink-500/30' : 'bg-transparent'
       }`}>
